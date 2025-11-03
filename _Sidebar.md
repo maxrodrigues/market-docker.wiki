@@ -2,12 +2,13 @@
 
 * [🏠 Início](Home)
 
-<!-- 
-# 💻 Desenvolvimento
 
+## 💻 Desenvolvimento
+* [Guia de Desenvolvimento](Guia-de-Desenvolvimento)
+
+<!-- 
 * [Configuração Local](Configuracao-Local)
 * [Arquitetura do Sistema](Arquitetura-do-Sistema)
-* [Guia de Desenvolvimento](Guia-de-Desenvolvimento)
 * [APIs e Integrações](APIs-e-Integracoes)
 -->
 <!-- 
