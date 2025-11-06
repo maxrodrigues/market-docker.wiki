@@ -53,3 +53,6 @@ Tipo | Descrição | Observações
 `raw` | Mudanças relacionadas a arquivos de configuração, dados ou parâmetros. | Ex: Alteração em um arquivo .env ou um arquivo de configuração JSON.
 `cleanup` | Remoção de código comentado ou trechos desnecessários. | Focado em limpeza e manutenibilidade.
 `remove` | `Exclusão de arquivos, diretórios ou funcionalidades obsoletas. | Indica remoção intencional de grandes partes do projeto.
+
+
+Caso tenha alguma duvida de como fazer o commit, instale o [git-helper](https://github.com/maxrodrigues/git-helper)
